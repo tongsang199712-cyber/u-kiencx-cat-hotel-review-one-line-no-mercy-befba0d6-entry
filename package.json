@@ -1,0 +1,1 @@
+{"description":"A one-line program that writes a cat's hotel review of its human to /output/entry.txt.","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"u-kiencx-cat-hotel-review-one-line-no-mercy-befba0d6-entry","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
